@@ -82,10 +82,14 @@
   /* interior page header */
   .phead{padding:64px 0 0}
 
-  .doc{display:flex; align-items:flex-start; padding:70px 0 100px}
+  .doc{display:flex; align-items:flex-start; padding:104px 0 128px}
   .col{flex:0 1 690px; min-width:0; max-width:690px}
-  .margin{flex:0 0 240px; margin-left:60px; font-family:var(--sans); font-size:13px; line-height:1.62; color:var(--muted)}
-  .note{margin-bottom:34px}
+  .margin{flex:0 0 240px; margin-left:80px; padding-top:6px; font-family:var(--sans); font-size:13px; line-height:1.62; color:var(--muted)}
+  .note{margin-bottom:44px; padding-left:16px; border-left:2px solid var(--sage-line)}
+  /* each h2 in the main column starts a new section: clear divider + room */
+  .col > h2{margin-top:96px; padding-top:44px; border-top:1px solid var(--sage-line); position:relative}
+  .col > h2::before{content:""; position:absolute; left:0; top:-1px; width:44px; height:2px; background:var(--salmon)}
+  .col > h2 + p{margin-top:4px}
   .note b{display:block; color:var(--sage-deep); font-weight:600; margin-bottom:5px; font-size:13px}
 
   h1{font-family:var(--serif); font-size:37px; line-height:1.24; margin:0 0 24px; font-weight:600; color:var(--sage-deep); letter-spacing:-.012em}
